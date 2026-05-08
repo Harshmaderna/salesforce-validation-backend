@@ -10,7 +10,7 @@ const app = express();
 const PORT = process.env.PORT || 4000;
 app.use(cors({
   origin: [ 
-    "https://salesforce-validation-frontend.vercel.app/"
+    "https://salesforce-validation-frontend.vercel.app"
   ],
   credentials: true
 }))
